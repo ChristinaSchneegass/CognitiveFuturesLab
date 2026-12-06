@@ -1,0 +1,8 @@
+Cognitive Futures Lab website (draft)
+
+How to open it:
+1. If you received a .zip file, unzip it first (Windows: right-click > Extract All; Mac: double-click).
+2. Open this folder and double-click index.html. The site opens in your web browser.
+3. Use the menu at the top to move between pages. Everything works offline.
+
+Text, photos and bios are placeholders for now.
